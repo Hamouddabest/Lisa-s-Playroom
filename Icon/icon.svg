@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1646"/>
+      <stop offset="0.62" stop-color="#150b2b"/>
+      <stop offset="1" stop-color="#0b0618"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b2358"/>
+      <stop offset="1" stop-color="#1a0f33"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff3b0" stop-opacity="0.95"/>
+      <stop offset="0.55" stop-color="#ffe08a" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#ffe08a" stop-opacity="0.04"/>
+    </linearGradient>
+    <radialGradient id="pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe9a0" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffe9a0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEye" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff5a7a" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ff5a7a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+
+  <!-- back wall stripes (playroom wallpaper) -->
+  <g opacity="0.07" fill="#ffffff">
+    <rect x="90" y="0" width="46" height="700"/><rect x="250" y="0" width="46" height="700"/>
+    <rect x="410" y="0" width="46" height="700"/><rect x="570" y="0" width="46" height="700"/>
+    <rect x="730" y="0" width="46" height="700"/><rect x="890" y="0" width="46" height="700"/>
+  </g>
+
+  <!-- floor -->
+  <path d="M0 700 H1024 V1024 H0 Z" fill="url(#floor)"/>
+  <path d="M0 700 H1024" stroke="#5a3a82" stroke-width="6" opacity="0.6"/>
+
+  <!-- flashlight beam -->
+  <path d="M170 150 L1150 360 L820 1150 Z" fill="url(#beam)"/>
+  <ellipse cx="610" cy="800" rx="330" ry="110" fill="url(#pool)"/>
+
+  <!-- creepy-cute eyes in the dark, top right -->
+  <g>
+    <circle cx="738" cy="236" r="70" fill="url(#glowEye)" filter="url(#soft)"/>
+    <circle cx="858" cy="236" r="70" fill="url(#glowEye)" filter="url(#soft)"/>
+    <ellipse cx="738" cy="236" rx="40" ry="50" fill="#fdf7ff"/>
+    <ellipse cx="858" cy="236" rx="40" ry="50" fill="#fdf7ff"/>
+    <circle cx="722" cy="244" r="21" fill="#1a0b2e"/>
+    <circle cx="842" cy="244" r="21" fill="#1a0b2e"/>
+    <circle cx="715" cy="236" r="7" fill="#fff"/>
+    <circle cx="835" cy="236" r="7" fill="#fff"/>
+    <!-- pigtails silhouettes -->
+    <circle cx="655" cy="150" r="46" fill="#0d0620"/>
+    <circle cx="941" cy="150" r="46" fill="#0d0620"/>
+    <path d="M690 160 Q798 70 906 160 L906 190 Q798 130 690 190 Z" fill="#0d0620"/>
+  </g>
+
+  <!-- shadows under blocks -->
+  <ellipse cx="500" cy="812" rx="270" ry="38" fill="#05020c" opacity="0.55" filter="url(#soft)"/>
+
+  <!-- toy blocks -->
+  <!-- bottom-left red -->
+  <g>
+    <rect x="236" y="632" width="200" height="180" rx="22" fill="#e94b5f"/>
+    <rect x="236" y="632" width="200" height="50" rx="22" fill="#f6788a"/>
+    <text x="336" y="765" font-family="Arial Rounded MT Bold, Helvetica, Arial, sans-serif" font-weight="900" font-size="120" text-anchor="middle" fill="#fff6">L</text>
+  </g>
+  <!-- bottom-right blue -->
+  <g>
+    <rect x="452" y="632" width="200" height="180" rx="22" fill="#3d8bff"/>
+    <rect x="452" y="632" width="200" height="50" rx="22" fill="#74afff"/>
+    <text x="552" y="765" font-family="Arial Rounded MT Bold, Helvetica, Arial, sans-serif" font-weight="900" font-size="120" text-anchor="middle" fill="#fff6">I</text>
+  </g>
+  <!-- top yellow, tilted -->
+  <g transform="rotate(-9 440 520)">
+    <rect x="340" y="440" width="200" height="180" rx="22" fill="#ffc933"/>
+    <rect x="340" y="440" width="200" height="50" rx="22" fill="#ffe277"/>
+    <text x="440" y="573" font-family="Arial Rounded MT Bold, Helvetica, Arial, sans-serif" font-weight="900" font-size="120" text-anchor="middle" fill="#fff8">S</text>
+  </g>
+  <!-- fallen green block -->
+  <g transform="rotate(14 740 790)">
+    <rect x="670" y="730" width="150" height="130" rx="18" fill="#37c98b"/>
+    <rect x="670" y="730" width="150" height="36" rx="18" fill="#6fe3b2"/>
+  </g>
+
+  <!-- flashlight -->
+  <g transform="rotate(20 170 150)">
+    <rect x="30" y="112" width="110" height="76" rx="14" fill="#44485a"/>
+    <rect x="48" y="112" width="14" height="76" fill="#2c2f3d"/>
+    <rect x="80" y="112" width="14" height="76" fill="#2c2f3d"/>
+    <path d="M138 98 L196 76 L196 224 L138 202 Z" fill="#5d6177"/>
+    <ellipse cx="196" cy="150" rx="16" ry="75" fill="#fff3b0"/>
+  </g>
+  <circle cx="196" cy="160" r="90" fill="#fff3b0" opacity="0.45" filter="url(#soft2)"/>
+</svg>
